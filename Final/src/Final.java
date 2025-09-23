@@ -64,6 +64,6 @@ public class Final {
             System.out.println("Pepito no pudo salir de la feria. Inténtalo nuevamente");
         }
         System.out.println("===================================================");
-        sc.close();
     }
+
 }
